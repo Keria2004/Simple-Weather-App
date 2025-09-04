@@ -1,14 +1,32 @@
-# "Simple Weather Application using HTML, CSS &amp; JavaScript"
+🌤 Weather App
+📖 Giới thiệu
 
-## Overview of Weather App
+Đây là một ứng dụng thời tiết đơn giản được xây dựng bằng HTML, CSS và JavaScript.
+Ứng dụng cho phép người dùng nhập tên thành phố ở Việt Nam để xem thông tin thời tiết hiện tại (nhiệt độ, độ ẩm, trạng thái thời tiết, hình minh họa, …).
 
-It's a  Simple Weather Application made by using HTML, CSS &amp; JavaScript.
+Ứng dụng được phát triển nhằm luyện tập fetch API, DOM manipulation và thiết kế responsive với CSS.
 
-The app is created by [J. Siv Ram Shastri](https://www.linkedin.com/in/imsivram1999/) for helping out the beginners on how to make Simple Weather Application using HTML, CSS &amp; JavaScript
+🚀 Tính năng
 
-Live Demo:  https://prince-shivaram.github.io/Simple-Weather-App/
+Tìm kiếm thời tiết theo tên thành phố (Việt Nam).
 
-## Show some :heart: and :star: the repo if you like the design.
+Gợi ý tên thành phố khi nhập vào ô tìm kiếm.
 
-![WeatherApp](https://user-images.githubusercontent.com/42378118/99897986-fd02dc00-2cc3-11eb-9cac-f5b577bfef40.png)
+Hiển thị nhiệt độ hiện tại, trạng thái thời tiết, độ ẩm, nhiệt độ cao nhất/thấp nhất.
 
+Icon minh họa thời tiết.
+
+Giao diện gọn gàng, hỗ trợ responsive trên mobile.
+
+🛠 Công nghệ sử dụng
+
+HTML5
+
+CSS3 (Flexbox, Responsive Design)
+
+JavaScript (Fetch API, DOM Manipulation)
+
+OpenWeather API (nguồn dữ liệu thời tiết)
+
+📷 Giao diện
+![alt text](image.png)
